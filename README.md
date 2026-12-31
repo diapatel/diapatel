@@ -61,17 +61,15 @@ Two-level Monte Carlo research pipeline, with **up to 31x variance reduction** o
 
 ## 🗺️ My journey
 
-```mermaid
-timeline
-    title From first scripts to research
-    2023 : Python bootcamp projects : Web scraping and first ML models
-    2024 : Data analysis apps
-    2025 : Sentiment analysis and clustering projects
-    March 2026 : ReviewLens web app
-    June 2026 : Spotify data story
-    June to September 2026 : DOE/NSF-funded graph research
-    December 2026 : Portland Airbnb analysis
-```
+| When | Milestone |
+| :---: | --- |
+| 🌱 **2023** | Python bootcamp projects, web scraping and first ML models |
+| 📈 **2024** | Data analysis apps |
+| 🤖 **2025** | Sentiment analysis and clustering projects |
+| 💬 **Mar 2026** | ReviewLens web app |
+| 🎵 **Jun 2026** | Spotify data story |
+| 🔬 **Jun to Sep 2026** | DOE/NSF-funded graph research |
+| 🏠 **Dec 2026** | Portland Airbnb analysis |
 
 ## 🦉 Contribution streak
 
