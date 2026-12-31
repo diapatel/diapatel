@@ -1,46 +1,55 @@
- ### Hi there 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB1BC&height=220&section=header&text=Diya%20Patel&fontSize=64&fontColor=ffffff&desc=Data%20Analyst%20%7C%20Data%20Scientist&descSize=20&descAlignY=60" alt="Diya Patel, Data Analyst and Data Scientist" width="100%">
+</p>
 
-## A little about me
-Hi! I am Diya Patel and I'm on this exciting journey to explore the fascinating world of Data Science and Machine Learning. Through countless hours of learning and practicing, I aim to hone my skills in problem-solving, coding and all things data. Here on my Github account, I share my learnings and projects. Feel free to go through my repositories and connect with me. I'm always open to fresh opinions and perspectives.
+<p align="center">
+  <a href="https://www.linkedin.com/in/diya-patel-6939872b3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://diapatel.github.io/portfolio_website/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.kaggle.com/diyapatel02"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+</p>
 
-Peace out!
+## 👋 About me
 
-# Skillset
-| Category              | Tools / Languages/ Libraries                          |
-|-----------------------|------------------------------------------------------|
-| Tools                 |<img width="48" height="48" src="https://img.icons8.com/fluency/48/jupyter.png" alt="jupyter"/> <img width="48" height="48" src="https://img.icons8.com/color/48/git.png" alt="git"/>  <img width="48" height="48" src="https://img.icons8.com/color/48/pycharm.png" alt="pycharm"/> | 
-| Programming Languages | <img width="48" height="48" src="https://img.icons8.com/color/48/python--v1.png" alt="python--v1"/> |
-| Databases             | <img width="48" height="48" src="https://img.icons8.com/color/48/mysql-logo.png" alt="mysql-logo"/>|                                                | Web Framework         | <img width="50" height="50" src="https://img.icons8.com/ios-filled/50/flask.png" alt="flask"/>   | 
-| Data analysis         | <img width="48" height="48" src="https://img.icons8.com/color/48/numpy.png" alt="numpy"/>  <img width="65" height="48" src="https://th.bing.com/th?id=OIP.EpT7eRPdG4fAkKZ21XvqTQHaEt&w=313&h=199&c=8&rs=1&qlt=90&o=6&dpr=1.5&pid=3.1&rm=2" alt="pandas"/> |
-| Data visualization    |  <img width="48" height="48" src="https://numfocus.org/wp-content/uploads/2016/07/Matplotlib_Logo_191209.png" alt="matplotlib"/> <img width="65" height="65" src="https://th.bing.com/th/id/R.ba712d613753a957833a21e5088cafaf?rik=0HT2pXb7djEbrA&pid=ImgRaw&r=0" alt="seaborn"/> <img width="48" height="48" src="https://s3-ap-south-1.amazonaws.com/av-blog-media/wp-content/uploads/2017/01/04015019/plotly_logo.png" alt="plotly"/>|
-| Machine Learning      |   <img width="48" height="48" src="https://e7.pngegg.com/pngimages/905/45/png-clipart-scikit-learn-python-scikit-logo-brand-learning-text-computer.png" alt="scikit learn"/> |
+- 🎓 Data Science major, Business minor at **Portland State University**
+- 🔬 Undergraduate researcher on a **DOE/NSF-funded** fellowship with Prof. Panayot Vassilevski (June to September 2026)
+- 🔎 Open to **data analyst** and **data scientist** opportunities, both full-time roles and internships
 
+## 🚀 Featured work
 
-## My Github stats
+### 🏠 [Portland Airbnb Market Analysis](https://github.com/diapatel/airbnb-pdx-market-analysis)
+4,161 listings turned into a client report and dashboard for a new host.
+`Excel` `Power Query` `Power BI` `DAX`
 
-![Visitor](https://visitor-badge.laobi.icu/badge?page_id=diapatel.diapatel)
+<p align="center">
+  <a href="https://github.com/diapatel/airbnb-pdx-market-analysis"><img src="https://github.com/user-attachments/assets/aa021083-03a0-4216-9f78-630f789af682" alt="Airbnb dashboard overview" width="85%"></a>
+</p>
 
+### 🕸️ [White Noise Sampling on Graphs](https://github.com/diapatel/white-noise-sampling)
+Two-level Monte Carlo research pipeline, with **up to 31x variance reduction** on the datasets tested.
+`Python` `NumPy` `SciPy` `NetworkX`
 
-🌱 I’m currently learning Machine Learning<Br>
-😄 Pronouns: she/her<br>
-📫 How to reach me: pateldiya703@gmail.com
-<!--
-**diapatel/diapatel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--- -- 
--- [Github stats](https://github-readme-stats.vercel.app/api/top-langs/?username=diapatel&theme=github_dark_dimmed&show_icons=true)
--- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=diapatel&theme=github_dark_dimmed&show_icons=true)   
--- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=diapatel&layout=compact)
+### More projects
 
+| Project | What it does | Tools |
+| --- | --- | --- |
+| 🍜 [8 Week SQL Challenge](https://github.com/diapatel/8-week-sql-challenge) | Business case studies solved in SQL | PostgreSQL |
+| 🏏 [IPL Insights](https://github.com/diapatel/ipl-insights) | Explores cricket match and player statistics | Python, Streamlit |
+| 💬 [ReviewLens](https://github.com/diapatel/review-lens) | Sentiment analysis from model to web app | XGBoost, FastAPI |
 
+## 🧰 Toolkit
 
-Here are some ideas to get you started:
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square" alt="Power BI">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+</p>
 
-- 🔭 I’m currently working on ...
-- 
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-
-
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB1BC&height=100&section=footer" alt="" width="100%">
+</p>
