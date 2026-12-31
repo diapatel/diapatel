@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB1BC&height=220&section=header&text=Diya%20Patel&fontSize=64&fontColor=ffffff&desc=Data%20Analyst%20%7C%20Data%20Scientist&fontAlignY=40&descSize=20&descAlignY=60" alt="Diya Patel" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB1BC&height=220&section=header&text=Diya%20Patel&fontSize=64&fontColor=ffffff&fontAlignY=40" alt="Diya Patel" width="100%">
 </p>
 
 <p align="center">
