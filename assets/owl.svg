@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" width="200" height="210" role="img" aria-label="Purple owl perched on a branch">
+  <path d="M52 62 L46 18 L88 44 Z M148 62 L154 18 L112 44 Z" fill="#5B3FC4"/>
+  <ellipse cx="100" cy="112" rx="66" ry="76" fill="#7F5AF0"/>
+  <ellipse cx="100" cy="138" rx="41" ry="46" fill="#E9E2FF"/>
+  <path d="M80 126 l8 8 8-8 M104 126 l8 8 8-8 M92 146 l8 8 8-8 M80 164 l8 8 8-8 M104 164 l8 8 8-8" fill="none" stroke="#A991F7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 100 Q22 150 58 172 Q52 135 56 108 Z M164 100 Q178 150 142 172 Q148 135 144 108 Z" fill="#5B3FC4"/>
+  <circle cx="74" cy="84" r="27" fill="#fff"/><circle cx="126" cy="84" r="27" fill="#fff"/>
+  <circle cx="78" cy="86" r="13" fill="#1E1B2E"/><circle cx="122" cy="86" r="13" fill="#1E1B2E"/>
+  <circle cx="83" cy="81" r="4.5" fill="#fff"/><circle cx="127" cy="81" r="4.5" fill="#fff"/>
+  <path d="M90 101 L110 101 L100 118 Z" fill="#F2B134"/>
+  <path d="M18 190 H182" stroke="#2CB1BC" stroke-width="10" stroke-linecap="round"/>
+  <path d="M74 186 v10 M84 186 v10 M116 186 v10 M126 186 v10" stroke="#F2B134" stroke-width="7" stroke-linecap="round"/>
+</svg>
